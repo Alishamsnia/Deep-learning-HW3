@@ -1,0 +1,8 @@
+{
+  "name": "teacher_augmix",
+  "clean_accuracy": 0.125,
+  "clean_loss": 2.4197767972946167,
+  "cifar10c_mean_accuracy": 0.14333333333333334,
+  "pgd_linf_accuracy": 0.0,
+  "pgd_l2_accuracy": 0.0
+}

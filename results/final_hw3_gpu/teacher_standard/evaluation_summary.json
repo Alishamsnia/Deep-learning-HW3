@@ -1,0 +1,8 @@
+{
+  "name": "teacher_standard",
+  "clean_accuracy": 0.9681,
+  "clean_loss": 0.13128625395388227,
+  "cifar10c_mean_accuracy": 0.7399733333333333,
+  "pgd_linf_accuracy": 0.0,
+  "pgd_l2_accuracy": 0.3128
+}

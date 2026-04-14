@@ -1,0 +1,15 @@
+{
+  "name": "teacher_augmix",
+  "architecture": "resnet18",
+  "use_augmix": true,
+  "profile": {
+    "params_total": 11181642,
+    "params_trainable": 11181642,
+    "gmacs": 1.824805898,
+    "image_size": 224
+  },
+  "training": {
+    "checkpoint_path": "/home/ali/Master/Deep learning/HW3/Deep-learning-main/results/smoke_run/teacher_augmix/best_model.pt",
+    "reused": true
+  }
+}

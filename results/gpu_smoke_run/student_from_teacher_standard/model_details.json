@@ -1,0 +1,24 @@
+{
+  "name": "student_from_teacher_standard",
+  "architecture": "mobilenet_v2",
+  "teacher": "teacher_standard",
+  "profile": {
+    "params_total": 2236682,
+    "params_trainable": 2236682,
+    "gmacs": 0.319031818,
+    "image_size": 224
+  },
+  "training": {
+    "checkpoint_path": "/home/ali/Master/Deep learning/HW3/Deep-learning-main/results/gpu_smoke_run/student_from_teacher_standard/best_model.pt",
+    "best_val_acc": 0.125,
+    "history": [
+      {
+        "epoch": 1.0,
+        "train_loss": 1.0460345670580864,
+        "train_acc": 0.125,
+        "val_loss": 1.0524420738220215,
+        "val_acc": 0.125
+      }
+    ]
+  }
+}

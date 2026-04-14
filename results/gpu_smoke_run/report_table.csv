@@ -1,0 +1,5 @@
+name,clean_accuracy,clean_loss,cifar10c_mean_accuracy,pgd_linf_accuracy,pgd_l2_accuracy,transfer_pgd_linf_accuracy
+teacher_standard,0.125,3.4175606966018677,0.11833333333333333,0.0,0.0,
+teacher_augmix,0.125,2.4197767972946167,0.14333333333333334,0.0,0.0,
+student_from_teacher_standard,0.0,2.3409775495529175,0.056666666666666664,0.0,0.0,0.0
+student_from_teacher_augmix,0.0,2.327012538909912,0.05333333333333334,0.0,0.0,0.125

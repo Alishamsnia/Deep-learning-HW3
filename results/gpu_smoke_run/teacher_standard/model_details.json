@@ -1,0 +1,24 @@
+{
+  "name": "teacher_standard",
+  "architecture": "resnet18",
+  "use_augmix": false,
+  "profile": {
+    "params_total": 11181642,
+    "params_trainable": 11181642,
+    "gmacs": 1.824805898,
+    "image_size": 224
+  },
+  "training": {
+    "checkpoint_path": "/home/ali/Master/Deep learning/HW3/Deep-learning-main/results/gpu_smoke_run/teacher_standard/best_model.pt",
+    "best_val_acc": 0.0,
+    "history": [
+      {
+        "epoch": 1.0,
+        "train_loss": 2.294194519519806,
+        "train_acc": 0.21875,
+        "val_loss": 2.8448461294174194,
+        "val_acc": 0.0
+      }
+    ]
+  }
+}

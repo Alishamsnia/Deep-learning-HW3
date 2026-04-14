@@ -1,0 +1,43 @@
+{
+  "mode": "full",
+  "teacher_arch": "resnet18",
+  "seed": 42,
+  "device": "cuda:0",
+  "pretrained": true,
+  "data": {
+    "data_dir": "/home/ali/Master/Deep learning/HW3/Deep-learning-main/data",
+    "cifar10c_dir": "/home/ali/Master/Deep learning/HW3/Deep-learning-main/data/CIFAR-10-C",
+    "image_size": 224,
+    "batch_size": 32,
+    "num_workers": 2,
+    "subset_train": null,
+    "subset_test": null
+  },
+  "train": {
+    "epochs": 20,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "log_interval": 20,
+    "label_smoothing": 0.0
+  },
+  "attack": {
+    "steps": 20,
+    "linf_epsilon": 0.01568627450980392,
+    "linf_step_size": 0.00392156862745098,
+    "l2_epsilon": 0.25,
+    "l2_step_size": 0.05,
+    "num_analysis_samples": 2,
+    "tsne_samples": 200
+  },
+  "distill": {
+    "student_arch": "mobilenet_v2",
+    "alpha": 0.7,
+    "temperature": 4.0,
+    "epochs": 10
+  },
+  "output": {
+    "output_dir": "/home/ali/Master/Deep learning/HW3/Deep-learning-main/results",
+    "run_name": "final_hw3_gpu",
+    "reuse_checkpoints": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "student_from_teacher_standard",
+  "clean_accuracy": 0.0,
+  "clean_loss": 2.3409775495529175,
+  "cifar10c_mean_accuracy": 0.056666666666666664,
+  "pgd_linf_accuracy": 0.0,
+  "pgd_l2_accuracy": 0.0
+}
